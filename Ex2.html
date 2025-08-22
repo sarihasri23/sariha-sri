@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>User Information Form</title>
+</head>
+<body>
+  <h2>User Information Form</h2>
+  <form action="/submit" method="post">
+    <!-- Name Field -->
+    <label for="name">Full Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <!-- ID Field -->
+    <label for="userid">User ID:</label><br>
+    <input type="text" id="userid" name="userid" required><br><br>
+
+    <!-- Date of Birth Field -->
+    <label for="dob">Date of Birth:</label><br>
+    <input type="date" id="dob" name="dob" required><br><br>
+
+    <!-- Agree to Terms -->
+    <input type="checkbox" id="agree" name="agree" required>
+    <label for="agree">I agree to the terms and conditions</label><br><br>
+
+    <!-- Submit Button -->
+    <input type="submit" value="Submit">
+  </form>
+</body>
+</html>
+
